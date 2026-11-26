@@ -3,7 +3,7 @@ import numpy as np
 
 # 1. Load & gabungkan timestamp
 df = pd.read_csv(
-    "household_power_consumption.txt",
+    "C:\\Users\\naren\\2.UNESA\\Semester_3\\Desain_Analisis_Algoritma\\UAS\\WATTWISE\\Dataset\\household_power_consumption.txt",
     sep=";",
     na_values=["?"],
     low_memory=False
