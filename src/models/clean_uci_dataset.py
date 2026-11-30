@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 
 # 1. Baca dataset mentah UCI (sesuaikan nama file jika berbeda)
-file_path = "household_power_consumption.txt"
+file_path = r"C:\Users\naren\2.UNESA\Semester_3\Desain_Analisis_Algoritma\UAS\WATTWISE\data\raw\household_power_consumption.txt"
 
 df = pd.read_csv(
     file_path,
@@ -74,9 +74,9 @@ extreme_candidates = clean_days.sort_values(
 extreme_date = extreme_candidates.iloc[0]["date_only"]
 
 scenarios = {
-    "background_load_normal_1min.csv": normal_date,
-    "background_load_high_1min.csv": high_date,
-    "background_load_extreme_1min.csv": extreme_date,
+    r"C:\Users\naren\2.UNESA\Semester_3\Desain_Analisis_Algoritma\UAS\WATTWISE\data\processed\background_load_normal_1min.csv": normal_date,
+    r"C:\Users\naren\2.UNESA\Semester_3\Desain_Analisis_Algoritma\UAS\WATTWISE\data\processed\background_load_high_1min.csv": high_date,
+    r"C:\Users\naren\2.UNESA\Semester_3\Desain_Analisis_Algoritma\UAS\WATTWISE\data\processed\background_load_extreme_1min.csv": extreme_date,
 }
 
 # 7. Ekspor masing-masing skenario ke CSV
