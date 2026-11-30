@@ -8,7 +8,6 @@ def appliance_power_at(
     start_t: int,
     surge_duration_min: int = 1,
 ) -> float:
-  """Menghitung kebutuhan daya alat pada menit ke-minute_t jika dimulai di start_t."""
   if minute_t - start_t < surge_duration_min:
     return max(appliance.normal_watt, appliance.startup_watt)
   return appliance.normal_watt
@@ -22,7 +21,6 @@ def is_feasible_placement(
     capacity_w: float,
     surge_duration_min: int = 1,
 ) -> Tuple[bool, Optional[str]]:
-  """Memeriksa kelayakan penempatan alat mulai dari start_t hingga start_t + duration_min."""
   end_t = start_t + appliance.duration_min
   horizon = len(base_load)
 
